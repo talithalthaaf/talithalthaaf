@@ -25,15 +25,6 @@ Here are some ideas to get you started:
 
 </div>
 
-## Case studies
-
-<table>
-<tr><td width="32%"><b><a href="https://github.com/talithalthaaf/Project1ASD_TalithaAlthaf_NadyaAurelly">Project1ASD_TalithaAlthaf_NadyaAurelly</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Java · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/talithalthaaf/TO-DO-LIST-DONEDAY">TO-DO-LIST-DONEDAY</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Java · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/talithalthaaf/Undang.in">Undang.in</a></b></td><td>Project PAW TI-D Kelompok 7<br/><sub>Blade · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/talithalthaaf/UTP-PAW">UTP-PAW</a></b></td><td>A selected project from this GitHub profile.<br/><sub>PHP · 0 stars</sub></td></tr>
-</table>
-
 ## Creative toolkit
 
 `Blade` ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) `Hack`
@@ -43,7 +34,3 @@ Here are some ideas to get you started:
 <p align="center">
   <img src="https://www.gitskins.com/api/section/social?username=talithalthaaf&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F230268749%3Fu%3Da19af85c54d7e83fad87ef37797e09c419f0fa0e%26v%3D4" alt="talithalthaaf social visual" />
 </p>
-
-<a href="https://github.com/talithalthaaf">GitHub</a>
-
-<p align="center"><sub>talithalthaaf a></sub></p>
