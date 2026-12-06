@@ -25,12 +25,6 @@ Here are some ideas to get you started:
 
 </div>
 
-## The idea behind the work
-
-> Building useful things and learning in public.
-
-- 👥 **2** followers · **3** following
-
 ## Case studies
 
 <table>
@@ -52,4 +46,4 @@ Here are some ideas to get you started:
 
 <a href="https://github.com/talithalthaaf">GitHub</a>
 
-<p align="center"><sub>talithalthaaf · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=talithalthaaf">GitSkins</a></sub></p>
+<p align="center"><sub>talithalthaaf a></sub></p>
