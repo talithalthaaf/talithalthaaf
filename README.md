@@ -21,8 +21,6 @@ Here are some ideas to get you started:
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=talithalthaaf"><img src="https://www.gitskins.com/api/section/hero?username=talithalthaaf&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F230268749%3Fu%3Da19af85c54d7e83fad87ef37797e09c419f0fa0e%26v%3D4" alt="talithalthaaf hero visual" /></a>
 </p>
 
-<p><b>Freelance developer or consultant</b></p>
-
 </div>
 
 ## Creative toolkit
