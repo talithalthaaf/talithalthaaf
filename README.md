@@ -15,8 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## Selected work
-
 <div align="center">
 
 <p align="center">
@@ -32,8 +30,6 @@ Here are some ideas to get you started:
 > Building useful things and learning in public.
 
 - 👥 **2** followers · **3** following
-
-*Small, useful work over vague claims.*
 
 ## Case studies
 
